@@ -1,7 +1,15 @@
 {
   "name": "thaibath",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Thai Baht currency text conversion and formatting utilities",
+  "homepage": "https://github.com/arnonsang/thaibath#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arnonsang/thaibath.git"
+  },
+  "bugs": {
+    "url": "https://github.com/arnonsang/thaibath/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
